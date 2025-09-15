@@ -39,7 +39,14 @@ header {
   outline-color: black;
   outline-width: 4px;
   outline-style: solid;
-  background-color: royalblue;
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 200px;
+  background-image: url('../images/backgroundImageSmaller.png');
+  display: flex;
+  justify-content: center;
 }
 
 header h1 {
@@ -50,22 +57,23 @@ header h1 {
 nav a {
   font-family: "Roboto Slab", serif;
   font-size: large;
-  color: #5c32a8;
+  color: #3238a8;
 }
 
 h1 {
   font-family: "Roboto Slab", serif;
   font-size: xx-large;
-  color: #5c32a8;
+  color: #3238a8;
 }
 
 header img {
   margin: 30px;
   border: 5px;
-  border-radius: 5px;
+  border-radius: 30%;
   outline-width: 3px;
   outline-color: white;
   outline-style: solid;
+
 }
 
 .address {
@@ -88,7 +96,7 @@ hr {
 section h3 {
   font-family: "Roboto Slab", serif;
   font-size: xx-large;
-  color: #5c32a8;
+  color: #3238a8
 }
 
 section h2 {
