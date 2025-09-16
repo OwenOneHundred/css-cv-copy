@@ -49,6 +49,13 @@ header {
   justify-content: center;
 }
 
+.bodySection {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  padding: 10px;
+  gap: 20px;
+}
+
 header h1 {
   font-family: "Roboto Slab", serif;
   font-size: xx-large;
@@ -57,13 +64,13 @@ header h1 {
 nav a {
   font-family: "Roboto Slab", serif;
   font-size: large;
-  color: #3238a8;
+  color: royalblue;
 }
 
 h1 {
   font-family: "Roboto Slab", serif;
   font-size: xx-large;
-  color: #3238a8;
+  color: royalblue;
 }
 
 header img {
@@ -73,7 +80,6 @@ header img {
   outline-width: 3px;
   outline-color: white;
   outline-style: solid;
-
 }
 
 .address {
@@ -96,7 +102,7 @@ hr {
 section h3 {
   font-family: "Roboto Slab", serif;
   font-size: xx-large;
-  color: #3238a8
+  color: royalblue
 }
 
 section h2 {
